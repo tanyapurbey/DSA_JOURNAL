@@ -1,0 +1,36 @@
+Problem 344
+in place traversal of string
+
+In the question array of characters is given.
+
+*** Note : IF STRING IS GIVEN . then  char[] arr = str.toCharArray();
+
+*** Solution 1 ***
+int left = 0;
+int right = arr.length -1 ;
+while(left < right){
+   char temp = arr[right];
+   arr[right] = arr[left];
+   arr[left] = temp;
+}
+
+Complexity:
+- Time: (O(n))
+- Space: (O(1))
+
+Note : Converting Array back to String = new String(arr)
+
+*** Solution 2 ***
+for(int i = 0 ; i <s.length/2 ; i++){
+  char temp =s[s.length - i - 1];
+  s[s.length - i - 1] = s[i];
+  s[i] = temp;
+}
+
+n=5 
+then n[4] = n[1]
+n[3] = n[2]
+
+Complexity:
+- Time: (O(n))
+- Space: (O(1))
